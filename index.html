@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UX Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <h1>Jacob Metz</h1>
+                <p class="lead">Computer Science Student & Full-Stack Developer</p>
+                <div class="about-content">
+                    <p>
+                        I'm a Computer Science student at Montana State University, graduating in December 2025.
+                        My passion lies in building lightweight solutions to real-world problems that run on anything. I enjoy creating software
+                        that is simple, functional, and stays out of the way.
+                    </p>
+                    <p>
+                        <strong>Contact:</strong> jacobmetz@proton.me<br>
+                        <strong>GitHub:</strong> <a href="https://github.com/knobby-tires" target="_blank" rel="noopener">github.com/knobby-tires</a>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <h2>Skills & Experience</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3>Languages</h3>
+                        <ul>
+                            <li>Rust</li>
+                            <li>Go</li>
+                            <li>Python</li>
+                            <li>C / C++</li>
+                            <li>Java</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Web Technologies</h3>
+                        <ul>
+                            <li>React / Next.js</li>
+                            <li>Actix Web (Rust)</li>
+                            <li>Node.js</li>
+                            <li>RESTful APIs</li>
+                            <li>Go Templates</li>
+                        </ul>
+                    </div>
+                    <div class="skill-category">
+                        <h3>System Administration</h3>
+                        <ul>
+                            <li>Docker</li>
+                            <li>FreeBSD Jails</li>
+                            <li>VPS Deployment</li>
+                            <li>Network Configuration</li>
+                            <li>Self-hosted Services</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Projects</h2>
+
+                <!-- Project 1: Steam Library Stats -->
+                <article class="project">
+                    <div class="project-header">
+                        <h3>Steam Library Stats</h3>
+                        <span class="project-type">Web Application</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-section">
+                            <h4>The Problem</h4>
+                            <p>
+                                It was time to upgrade storage in my computer and there wasn't an easy way to determine the total volume of my steam
+                                library. I wanted to be able to fit all of my games so I made a tool that allowed me to measure how large my entire
+                                steam library is. All it requires is a link to your steam account. I also included a test link for those wanting to try
+                                it out without having to enter their profile information.
+
+                            </p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Tools Used</h4>
+                            <ul class="tools-list">
+                                <li>Rust</li>
+                                <li>Actix Web Framework</li>
+                                <li>Steam Web API</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Discovery Process</h4>
+                            <p><strong>User Research:</strong> Since this was only for me initially, most of my user resource was brainstorming what
+                            I needed the site to do. I wanted it simple and easy.</p>
+
+                            <p><strong>Design Decisions:</strong> Single page interface that is straight to the point. Easy to navigate, easy to use, occupies no space in your brain.</p>
+
+                            <p><strong>Prototyping:</strong> Wireframed layout focusing on data clarity, tested different color schemes and data presentation formats.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Usability Heuristics Applied</h4>
+                            <ul>
+                                <li><strong>Visibility of System Status:</strong> Real-time feedback showing calculation speed</li>
+                                <li><strong>Match Between System and Real World:</strong> Uses familiar Steam URLs and terminology</li>
+                                <li><strong>Consistency:</strong> Loosely reflects Steam color scheme</li>
+                                <li><strong>Recognition Rather Than Recall:</strong> Sample account provided for testing</li>
+                                <li><strong>Aesthetic and Minimalist Design:</strong> Only essential information displayed</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>User Testing</h4>
+                            <p>5 friends tested the application. 100% task completion rate with average time to first result of less than a second.
+                            This whole project was on a pyhton web framework and took nearly 4 seconds to get results, forcing a switch to a rust based framework. Live at <a href="https://steamlibrarystats.com" target="_blank" rel="noopener">steamlibrarystats.com</a></p>
+                        </div>
+
+                        <div class="project-image">
+                            <img src="steam-library-stats.png" alt="Steam Library Stats Interface">
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: Weather Texter -->
+                <article class="project">
+                    <div class="project-header">
+                        <h3>Weather Texter</h3>
+                        <span class="project-type">Automated Notification System</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-section">
+                            <h4>The Problem</h4>
+                            <p>
+                                I use a minimalist phone without a weather app. I needed daily weather information
+                                to plan my day but checking weather on my laptop every morning was tedious and easy
+                                to forget.
+                            </p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Tools Used</h4>
+                            <ul class="tools-list">
+                                <li>Go</li>
+                                <li>OpenWeatherMap API</li>
+                                <li>FreeBSD Cron</li>
+                                <li>Email-to-SMS Gateway</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Discovery Process</h4>
+                            <p><strong>Problem Analysis:</strong> Researched SMS delivery methods and discovered carrier email-to-SMS gateways as a free alternative to paid SMS APIs.</p>
+
+                            <p><strong>Solution Design:</strong> Automated Go program running on FreeBSD server via cron, fetches weather data and sends formatted SMS each morning at 7 AM.</p>
+
+                            <p><strong>Information Architecture:</strong> Determined essential weather info for SMS format prioritizing current temperature, conditions, high/low, and precipitation chance for quick scanning.</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Usability Heuristics Applied</h4>
+                            <ul>
+                                <li><strong>Visibility of System Status:</strong> Daily text confirms system is working</li>
+                                <li><strong>Recognition Rather Than Recall:</strong> Information comes automatically, no need to remember to check</li>
+                                <li><strong>Flexibility and Efficiency:</strong> Completely automated after setup</li>
+                                <li><strong>Aesthetic and Minimalist Design:</strong> Contains only essential weather information</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>User Testing</h4>
+                            <p>Tested message format iterations for readability while getting ready in the morning.
+                            Monitored reliability for the last 6 months with no issues.</p>
+                        </div>
+                        <div class="project-image">
+                            <img src="weather-texter.png" alt="Weather notification system">
+                    </div>
+                </article>
+
+                <!-- Project 3: UX Course Project -->
+                <article class="project">
+                    <div class="project-header">
+                        <h3>Jacob's Flight Tracker (UX Course Project)</h3>
+                        <span class="project-type">Flight Coordination System</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-section">
+                            <h4>The Problem</h4>
+                            <p>
+                                While working as a valet driver, my coworkers and I needed to track airport shuttle pickups
+                                with constantly changing flight delays. Without a centralized system, drivers were tediously refreshing flight
+                                tracking websites. My site makes all flights refresh at once and displayed all in the same place.
+                            </p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Tools Used</h4>
+                            <ul class="tools-list">
+                                <li>Go</li>
+                                <li>Go Templates</li>
+                                <li>Lighttpd</li>
+                                <li>FlightAware API</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Discovery Process</h4>
+                            <p><strong>User Research:</strong> Interviewed coworkers to gather needs for the service. I found that we wanted
+                            something that was visible at a glance with no clutter or extra menus. Just a one page site that does what we need.</p>
+
+                            <p><strong>Sketches & Brainstorming:</strong> Sketched out different layout approaches and settled on the one that most
+                            clearly represents the information needed.</p>
+
+                            <p><strong>Prototypes:</strong> Created low quality sketches iteratively until I landed on something I liked and
+                            temporarily built a prototype in plain HTML</p>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>Usability Heuristics Applied</h4>
+                            <ul>
+                                <li><strong>Visibility of System Status:</strong> Color coded status badges</li>
+                                <li><strong>Match Between System and Real World:</strong> Uses airline terminology (flight numbers, crew, pickup/dropoff)</li>
+                                <li><strong>User Control and Freedom:</strong> Remove button for each flight, Add Flight functionality</li>
+                                <li><strong>Consistency and Standards:</strong> Uniform card layout with consistent button placement</li>
+                                <li><strong>Error Prevention:</strong> Tested at work over the course of a week</li>
+                                <li><strong>Recognition Rather Than Recall:</strong> All flight details visible without clicking into extra menus</li>
+                                <li><strong>Aesthetic and Minimalist Design:</strong> Clean white background, only relevant information displayed</li>
+                            </ul>
+                        </div>
+
+                        <div class="project-section">
+                            <h4>User Testing</h4>
+
+                            <p><strong>Live Beta:</strong> Ongoing test with all coworkers participating. Currently serves roughly 15 active users tracking ~25 flights daily. Live at <a href="https://shuttlecoordinator.com" target="_blank" rel="noopener">shuttlecoordinator.com</a>
+                            (demo/Demo123)</p>
+                        </div>
+
+                        <div class="project-image">
+                            <img src="todays-flights.png" alt="Jacob's Flight Tracker Interface">
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+    </main>
+</body>
+</html>
